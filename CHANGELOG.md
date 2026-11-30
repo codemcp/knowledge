@@ -1,3 +1,9 @@
+## [2.2.26](https://github.com/codemcp/knowledge/compare/v2.2.25...v2.2.26) (2026-11-30)
+
+### Bug Fixes
+
+- **ci:** publish with npm 11 by using Node 24 in the release job ([#65](https://github.com/codemcp/knowledge/issues/65)) ([549ec42](https://github.com/codemcp/knowledge/commit/549ec42584ae671b837753db558a17b640f0b666))
+
 ## [2.2.25](https://github.com/codemcp/knowledge/compare/v2.2.24...v2.2.25) (2026-11-30)
 
 ### Bug Fixes
